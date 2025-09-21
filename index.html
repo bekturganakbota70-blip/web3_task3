@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 3 – Table and Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Task 3 – Table and Form</h1></header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="task1.html">Task 1</a>
+    <a href="task2.html">Task 2</a>
+    <a href="task3.html">Task 3</a>
+    <a href="task4.html">Task 4</a>
+  </nav>
+
+  <main class="content">
+    <h2>Student Grades Table</h2>
+    <table class="grades">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Course</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Akbota</td>
+          <td>Web Development</td>
+          <td class="highlight">A</td>
+        </tr>
+        <tr>
+          <td>Aliya</td>
+          <td>Databases</td>
+          <td>B+</td>
+        </tr>
+        <tr>
+          <td rowspan="2">Dias</td>
+          <td>Algorithms</td>
+          <td>A-</td>
+        </tr>
+        <tr>
+          <td>Math</td>
+          <td>B</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Feedback Form</h2>
+    <form class="feedback">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="role">Role:</label>
+      <select id="role" name="role">
+        <option>Student</option>
+        <option>Teacher</option>
+      </select><br><br>
+
+      <p>Do you like this website?</p>
+      <input type="radio" id="yes" name="like" value="yes">
+      <label for="yes">Yes</label>
+      <input type="radio" id="no" name="like" value="no">
+      <label for="no">No</label><br><br>
+
+      <label for="message">Comment:</label><br>
+      <textarea id="message" name="message" rows="4"></textarea><br><br>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </main>
+
+  <footer>&copy; 2025 My Website</footer>
+</body>
+</html>
